@@ -4,6 +4,7 @@ import { useState } from 'react';
 import ImageUpload from '@/components/ImageUpload';
 import PromptInput from '@/components/PromptInput';
 import ResultImage from '@/components/ResultImage';
+import { ThemeSwitch } from '@/components/theme-switch';
 
 export default function Home() {
   const [selectedImage, setSelectedImage] = useState<File | null>(null);
@@ -56,6 +57,10 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-background">
       <div className="container mx-auto px-4 py-8">
+        <div className="flex justify-end mb-8">
+          <ThemeSwitch />
+        </div>
+        
         <div className="text-center mb-12">
           <h1 className="text-4xl font-bold text-foreground mb-4">
             AI Image Transformer
